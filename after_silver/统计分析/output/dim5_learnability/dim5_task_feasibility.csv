@@ -1,0 +1,12 @@
+task,task_type,n_positive,n_subject,n_object,theoretical_max,density_pct,quality_filter,dl_feasibility,notes
+DTI: 药物-靶点亲和力 (ChEMBL IC50/Ki/Kd 回归),Regression,3080250,2274676,13607,30951516332,0.01,confidence_score>=7 → ChEMBL高置信子集,★★★★★,回归任务，值域跨10个数量级，需log变换
+DTI: 药物-靶点结合 (BindingDB 二分类),Binary Classification,2036377,1225569,7522,9218730018,0.0221,实验测量,★★★★★,正样本充足，负样本需随机采样或结构相似负例
+靶点-疾病关联 (OpenTargets 分类),Binary Classification,19777,29442,9309,274075578,0.0072,score>=0.5,★★★★☆,分数连续可做回归；低于0.5的可视为负例
+蛋白功能预测 (GO Terms 多标签分类),Multi-label Classification,162025,19676,38739,762228564,0.0213,排除纯计算推断证据,★★★★★,标准 benchmark，输入蛋白序列，输出GO term集合
+蛋白-蛋白互作 (STRING PPI 二分类),Binary Classification,473860,16201,16201,262472401,0.1805,score>=700 (high confidence),★★★★☆,类不平衡严重，负样本需用未知对（OpenWorld假设）
+蛋白-通路归属 (Reactome 多标签分类),Multi-label Classification,48999,12111,2848,34492128,0.1421,全部（TAS+IEA）,★★★☆☆,通路数较少（2848），标签空间小；偏向监督学习
+变异致病性预测 (ClinVar 三分类),3-class Classification,585190,4417574,28610,126386792140,0.0005,专家审核（review_stars>=2）,★★★★☆,致病/VUS/良性三分类；VUS是最难区分的类别
+药物副作用预测 (SIDER 多标签分类),Multi-label Classification,145321,1459,4251,6202209,2.3431,说明书明确记载,★★★☆☆,仅1459种药物，规模偏小；可结合DrugCentral AE扩充
+PROTAC 降解活性 (回归 DC50/Dmax),Regression,12493,27905,146,4074130,0.3066,全部,★★☆☆☆,样本量偏少；适合迁移学习（先在ChEMBL预训练）
+基因必要性预测 (DepMap 二分类),Binary Classification,2181796,12326,1959,24146634,9.0356,probability>=0.5,★★★★☆,矩阵较密集；可做按癌症类型的分层分析
+AMP 抗菌活性 (CAMP 多类分类),Multi-label Classification,12077,12027,25,300675,4.0166,验证序列,★★★☆☆,序列→活性；数据量中等，需增强（序列扰动）

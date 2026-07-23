@@ -1,0 +1,4 @@
+path_template,hop,step1,step2,step3,bottleneck
+Drug→Target→Pathway→Disease,3,"Drug w/ target: 2,754/9,990 (27.6%)","Target in Reactome: 12,111 proteins","Pathways: 2,848",Drug→Target (DrugCentral UniProt覆盖率)
+GWAS Trait→Gene→Protein→Drug,3,"GWAS traits: 20,047","ClinVar genes: 28,340","UniProt proteins: 20,416",Gene↔Protein 映射（需 HGNC/Ensembl-UniProt 桥接）
+Disease→Protein→PPI neighbor→Drug,3,"Disease→Protein (OT): 5,273 targets",PPI neighbors (STRING>=700),"Drug hits: via ChEMBL (8,826 w/ activity)",OT用Ensembl ID，需映射到UniProt→STRING

@@ -1,0 +1,20 @@
+adc_name,drugbank_id,antibody_target,target_uniprot,target_common_name,payload,linker_type,linker_cleavable,drug_antibody_ratio,notes
+Brentuximab vedotin,DB08870,CD30,P28908,TNFRSF8,MMAE,valine-citrulline dipeptide,yes,4,Adcetris; protease-cleavable vc-MMAE
+Trastuzumab emtansine,DB05773,HER2,P04626,ERBB2,DM1,SMCC thioether,no,3.5,Kadcyla; non-cleavable linker
+Trastuzumab deruxtecan,DB14962,HER2,P04626,ERBB2,DXd,tetrapeptide GGFG,yes,8,Enhertu; high DAR cleavable linker
+Enfortumab vedotin,DB13007,Nectin-4,Q96NY8,NECTIN4,MMAE,valine-citrulline dipeptide,yes,3.8,Padcev
+Datopotamab deruxtecan,DB16410,TROP2,P09758,TACSTD2,DXd,tetrapeptide GGFG,yes,4,Datroway
+Sacituzumab govitecan,DB12893,TROP2,P09758,TACSTD2,SN-38,CL2A hydrolysable,yes,7.6,Trodelvy; pH-sensitive linker
+Polatuzumab vedotin,DB12240,CD79b,P40259,CD79B,MMAE,valine-citrulline dipeptide,yes,3.5,Polivy
+Inotuzumab ozogamicin,DB05889,CD22,P20273,CD22,Calicheamicin,hydrazone + disulfide,yes,6,Besylomab; acid-cleavable + reducible
+Gemtuzumab ozogamicin,DB00056,CD33,P20138,CD33,Calicheamicin,hydrazone,yes,2-3,Mylotarg; first approved ADC (2000)
+Mirvetuximab soravtansine,DB12489,FRα,P15328,FOLR1,DM4,sulfo-SPDB disulfide,yes,3.4,Elahere; reducible disulfide linker
+Belantamab mafodotin,DB15719,BCMA,Q02223,TNFRSF17,MMAF,maleimide thioether,no,4,Blenrep; non-cleavable auristatin F
+Tisotumab vedotin,DB16732,Tissue Factor,P13726,F3,MMAE,valine-citrulline dipeptide,yes,4,Tivdak
+Loncastuximab tesirine,DB16222,CD19,P15391,CD19,SG3199,valine-alanine PBD dimer,yes,2.3,Zynlonta; PBD dimer payload
+Camidanlumab tesirine,DB16411,CD25 (IL2Rα),P01589,IL2RA,SG3199,valine-alanine PBD dimer,yes,2.3,Cami-T; PBD dimer
+Rovalpituzumab tesirine,DB13017,DLL3,Q9NYJ7,DLL3,SG3199,valine-alanine PBD dimer,yes,2,Rova-T
+Telisotuzumab vedotin,DB15104,c-Met,P08581,MET,MMAE,valine-citrulline dipeptide,yes,3.1,ABBV-399
+Coltuximab ravtansine,DB06342,CD19,P15391,CD19,DM4,SPDB disulfide,yes,3.5,SAR3419
+Glembatumumab vedotin,DB05996,GPNMB,Q14956,GPNMB,MMAE,valine-citrulline dipeptide,yes,3.9,CDX-011
+Depatuxizumab mafodotin,DB11731,EGFR (amplified),P00533,EGFR,MMAF,maleimide thioether,no,4,ABT-414; targets EGFR-amplified cells

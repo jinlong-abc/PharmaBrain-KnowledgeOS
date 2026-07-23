@@ -1,0 +1,3 @@
+graph,n_nodes,n_edges,n_components,largest_component,largest_pct,isolated_nodes,n_compounds,n_targets
+STRING PPI (score>=400),19488,1858944,2,19486,100.0,0,,
+ChEMBL DTI 二部图,2288283,12787761,273,2285069,99.9,0,2274676.0,13607.0

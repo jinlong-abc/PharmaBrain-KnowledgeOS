@@ -1,0 +1,33 @@
+entity_type,source,count,db
+Protein,UniProt,20416,uniprot.db
+Protein,STRING,19699,string.db
+Protein,BindingDB,7522,bindingdb.db
+Protein,ChEMBL,9245,chembl.db
+Gene,KEGG,24252,kegg.db
+Gene,DepMap,12203,depmap.db
+Gene,ClinVar,28340,clinvar.db
+Disease,OpenTargets,46960,opentargets.db
+Disease,GWAS,20047,gwas.db
+Disease,ClinVar,28610,clinvar.db
+Compound,ChEMBL,2431025,chembl.db
+Compound,PubChem,0,pubchem.db
+Compound,BindingDB,1225569,bindingdb.db
+Drug,DrugCentral,9990,drugcentral.db
+Drug,SIDER,1459,sider.db
+Pathway,KEGG,370,kegg.db
+Pathway,Reactome,2848,reactome.db
+Variant,ClinVar,4417666,clinvar.db
+Variant,GWAS,1064375,gwas.db
+Structure,PDB,250359,pdb.db
+Structure,SAbDab,10566,sabdab.db
+Structure,CovBinderInPDB,3555,covbinderinpdb.db
+GO Term,GO,38739,go.db
+Antibody,TherapeuticAbDB,1133,therasabdab.db
+Antibody,ADCdb,247,adcdb.db
+AMP,CAMP,12027,camp.db
+AMP,DRAMP,590,dramp.db
+PROTAC/TPD,PROTACdb,6107,protacdb.db
+PROTAC/TPD,TPDdb,27905,tpddb.db
+ADC,ADCdb,2159,adcdb.db
+Cell Line,DepMap,1959,depmap.db
+Covalent Binder,CovBinderInPDB,2042,covbinderinpdb.db

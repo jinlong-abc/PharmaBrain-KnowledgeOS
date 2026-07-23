@@ -1,0 +1,19 @@
+subject,relation,object,db,unique_pairs,note
+Compound,binds,Protein,chembl.db,12787761,去重对
+Compound,binds,Protein,bindingdb.db,2036377,去重对
+Drug,targets,Protein,drugcentral.db,20968,去重对
+Drug,treats,Disease,chembl.db,55009,去重对
+Drug,treats,Disease,drugcentral.db,38306,去重对
+Drug,causes_AE,Disease,sider.db,145321,去重对
+Drug,causes_AE,Disease,drugcentral.db,400908,去重对
+Protein,participates_in,Pathway,reactome.db,48999,去重对
+Gene,participates_in,Pathway,kegg.db,39327,去重对
+Protein,associated_with,Disease,opentargets.db,2273717,去重对
+Variant,causes,Disease,clinvar.db,5722912,去重对
+Protein,annotated_with,GO Term,go.db,289043,去重对
+Protein,interacts_with,Protein,string.db,1858944,score>=400
+Protein,has_structure,Structure,pdb.db,470430,去重对
+Gene,expressed_in,Cell Line,depmap.db,17499682,去重对
+Gene,essential_in,Cell Line,depmap.db,2181796,prob>=0.5
+PROTAC/TPD,degrades,Protein,tpddb.db,10204,去重对
+Covalent Binder,covalently_binds,Protein,covbinderinpdb.db,3116,去重对

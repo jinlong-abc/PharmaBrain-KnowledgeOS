@@ -1,0 +1,20 @@
+,Protein,Gene,Disease,Compound,Drug,Pathway,Variant,GO Term,Structure,Antibody,PROTAC/TPD,ADC,AMP,Cell Line,Covalent Binder,Pathogen
+Protein,interacts_with,,associated_with,,,participates_in,,annotated_with,has_structure,,,,,,,
+Gene,,,associated_with,,,participates_in,,,,,,,,"essential_in
+expressed_in",,
+Disease,,,,,,,,,,,,,,,,
+Compound,binds,,,,,,,,,,,,,,,
+Drug,targets,,"causes_AE
+tested_in
+treats",,,,,,,,,,,,,
+Pathway,,,,,,,,,,,,,,,,
+Variant,,,causes,,,,,,,,,,,,,
+GO Term,,,,,,,,,,,,,,,,
+Structure,,,,,,,,,,,,,,,,
+Antibody,targets,,,,,,,,,,,,,,,
+PROTAC/TPD,degrades,,,,,,,,,,,,,,,
+ADC,,,treats,,,,,,,,,,,,,
+AMP,,,,,,,,,,,,,,,,kills
+Cell Line,,,,,,,,,,,,,,,,
+Covalent Binder,covalently_binds,,,,,,,,,,,,,,,
+Pathogen,,,,,,,,,,,,,,,,

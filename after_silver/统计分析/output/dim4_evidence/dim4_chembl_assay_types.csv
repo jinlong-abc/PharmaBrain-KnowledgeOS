@@ -1,0 +1,26 @@
+standard_type,n,category
+Potency,4473260,Potency/Inhibition
+GI50,2614916,Potency/Inhibition
+IC50,2513213,Potency/Inhibition
+Percent Effect,1328366,Efficacy/Activity
+Inhibition,1277480,Potency/Inhibition
+MIC,700821,Antimicrobial
+Activity,663643,Efficacy/Activity
+Ki,638883,Potency/Inhibition
+EC50,485814,Potency/Inhibition
+INHIBITION,339133,Potency/Inhibition
+AC50,232180,Potency/Inhibition
+Kd,176100,Potency/Inhibition
+Z score,147592,HTS Screen
+Ratio IC50,125725,Potency/Inhibition
+Ratio,112729,Other
+GI,99950,Cytotoxicity
+ED50,96407,Efficacy/Activity
+IZ,91661,Other
+CC50,91245,Cytotoxicity
+T1/2,79056,ADME/Pharmacokinetics
+Residual Activity,73944,Other
+CL,66818,Other
+FC,58919,Other
+Solubility,54208,Other
+LC50,51846,Other

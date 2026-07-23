@@ -1,0 +1,75 @@
+# ── Python ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Environments / secrets ────────────────────────────────────────
+.env
+.env.*
+*.env
+!.env.example
+app/config.yaml
+config.yaml
+
+# ── Local user DB / app outputs ───────────────────────────────────
+app/data/pharma_users.db
+app/data/pharma_users.db-wal
+app/data/pharma_users.db-shm
+app/data/downloads/
+data/downloads/
+
+# ── Large data artifacts ──────────────────────────────────────────
+data/raw/
+data/silver/
+data/neo4j/
+data/qdrant/
+data/manual_build/*.db
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# ── Gold-layer generated artifacts ────────────────────────────────
+gold/kg/csv/
+gold/vector/models/
+*.pkl
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.sdf
+*.sdf.gz
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+
+# ── Logs and runtime files ────────────────────────────────────────
+logs/
+*.log
+*.tmp
+*.bak
+*.swp
+nohup.out
+
+# ── IDE / OS ──────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ── Jupyter ───────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Manuscript scratch outputs that are not source docs ───────────
+项目文章撰写/gpt/图片构建/figures/*.png
+项目文章撰写/gpt/图片构建/figures/*.pdf

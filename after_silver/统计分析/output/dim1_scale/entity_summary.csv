@@ -1,0 +1,16 @@
+entity_type,max_count,sources,source_counts
+Variant,4417666,"ClinVar, GWAS","4417666, 1064375"
+Compound,2431025,"ChEMBL, PubChem, BindingDB","2431025, 0, 1225569"
+Structure,250359,"PDB, SAbDab, CovBinderInPDB","250359, 10566, 3555"
+Disease,46960,"OpenTargets, GWAS, ClinVar","46960, 20047, 28610"
+GO Term,38739,GO,38739
+Gene,28340,"KEGG, DepMap, ClinVar","24252, 12203, 28340"
+PROTAC/TPD,27905,"PROTACdb, TPDdb","6107, 27905"
+Protein,20416,"UniProt, STRING, BindingDB, ChEMBL","20416, 19699, 7522, 9245"
+AMP,12027,"CAMP, DRAMP","12027, 590"
+Drug,9990,"DrugCentral, SIDER","9990, 1459"
+Pathway,2848,"KEGG, Reactome","370, 2848"
+ADC,2159,ADCdb,2159
+Covalent Binder,2042,CovBinderInPDB,2042
+Cell Line,1959,DepMap,1959
+Antibody,1133,"TherapeuticAbDB, ADCdb","1133, 247"

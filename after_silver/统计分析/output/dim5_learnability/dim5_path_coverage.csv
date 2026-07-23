@@ -1,0 +1,10 @@
+path,hop,starting_entity,reachable_start,total_start,coverage_pct,note
+Compound → Protein → GO Term,2,Compound,1479142,2274676,65.0,via ChEMBL target_uniprot
+Compound → Protein → Pathway,2,Compound,1479142,2274676,65.0,via ChEMBL target_uniprot → Reactome protein_pathways
+Compound → Protein → Disease,2,Protein (node overlap),8826,29442,30.0,UniProt in ChEMBL ∩ OpenTargets (symbol-based overlap estimate)
+Drug → Protein → Disease,2,Protein,3192,29442,10.8,DrugCentral uniprot_id → OpenTargets target_id overlap
+"Variant → Gene → Disease
+(pathogenic only)",2,Gene,9663,28340,34.1,ClinVar clinsig_simple=1 (pathogenic)
+"Disease → Protein
+(association≥0.5)",1,Disease,1614,46960,3.4,OpenTargets overall_score>=0.5
+Protein → Structure → Ligand,2,Protein,72525,20416,355.2,PDB SIFTS chain_uniprot mapping

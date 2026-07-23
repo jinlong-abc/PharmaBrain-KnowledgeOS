@@ -1,0 +1,12 @@
+,canonical_count
+Protein (UniProt),20416
+Gene (symbol),28340
+Disease (EFO),46960
+Compound (InChIKey),2409270
+Drug (DrugCentral),9990
+Pathway (Reactome),2848
+Pathway (KEGG),370
+Variant (ClinVar),4417666
+GO Term,38739
+Structure (PDB),250359
+Cell Line (DepMap),1959

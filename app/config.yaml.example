@@ -1,0 +1,46 @@
+# PharmaBrain KnowledgeOS — App 配置示例
+# 复制此文件为 config.yaml，填入真实的 Key 和密码
+# cp app/config.yaml.example app/config.yaml
+
+# ── LLM ──────────────────────────────────────────────────────────
+llm:
+  default_provider: deepseek
+
+  providers:
+    deepseek:
+      api_key: YOUR_DEEPSEEK_API_KEY
+      model: deepseek-chat
+
+    qwen:
+      api_key: YOUR_QWEN_API_KEY
+      model: qwen-max
+
+    claude:
+      api_key: YOUR_ANTHROPIC_API_KEY
+      model: claude-sonnet-4-6
+
+    openai:
+      api_key: YOUR_OPENAI_API_KEY
+      model: gpt-4o
+
+# ── 数据库连接 ────────────────────────────────────────────────────
+neo4j:
+  uri: bolt://localhost:7687
+  user: neo4j
+  password: YOUR_NEO4J_PASSWORD
+
+qdrant:
+  host: localhost
+  port: 6333
+
+# ── 检索参数 ─────────────────────────────────────────────────────
+retrieval:
+  vector_top_k: 5
+  graph_max_depth: 2
+  cypher_retry: 2
+
+# ── 服务端口 ─────────────────────────────────────────────────────
+server:
+  api_port: 8000
+  ui_port: 7860
+  host: 0.0.0.0

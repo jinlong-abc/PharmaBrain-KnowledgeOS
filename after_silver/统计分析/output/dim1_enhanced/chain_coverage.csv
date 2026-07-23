@@ -1,0 +1,42 @@
+chain_name,hops,position,entity_type,unique_count,sources
+Disease → Gene → Protein,3,1,Disease,11676,GWAS + UniProt
+Disease → Gene → Protein,3,2,Gene,14783,GWAS + UniProt
+Disease → Gene → Protein,3,3,Protein,14818,GWAS + UniProt
+Disease → Gene → Pathway,3,1,Disease,9888,GWAS + KEGG
+Disease → Gene → Pathway,3,2,Gene,6687,GWAS + KEGG
+Disease → Gene → Pathway,3,3,Pathway,370,GWAS + KEGG
+Gene → Protein → Pathway,3,1,Gene,11299,UniProt + Reactome
+Gene → Protein → Pathway,3,2,Protein,11307,UniProt + Reactome
+Gene → Protein → Pathway,3,3,Pathway,2270,UniProt + Reactome
+Compound → Protein → Pathway,3,1,Compound,1181935,ChEMBL(conf≥7) + Reactome
+Compound → Protein → Pathway,3,2,Protein,3369,ChEMBL(conf≥7) + Reactome
+Compound → Protein → Pathway,3,3,Pathway,2083,ChEMBL(conf≥7) + Reactome
+Compound → Protein → Disease,3,1,Compound,1183436,ChEMBL + UniProt + OpenTargets
+Compound → Protein → Disease,3,2,Protein,3674,ChEMBL + UniProt + OpenTargets
+Compound → Protein → Disease,3,3,Disease,5839,ChEMBL + UniProt + OpenTargets
+Disease → Gene → Protein → Pathway,4,1,Disease,10749,GWAS + UniProt + Reactome
+Disease → Gene → Protein → Pathway,4,2,Gene,8841,GWAS + UniProt + Reactome
+Disease → Gene → Protein → Pathway,4,3,Protein,8848,GWAS + UniProt + Reactome
+Disease → Gene → Protein → Pathway,4,4,Pathway,2234,GWAS + UniProt + Reactome
+Compound → Protein → Gene → Disease,4,1,Compound,1125901,ChEMBL(conf≥7) + UniProt + GWAS
+Compound → Protein → Gene → Disease,4,2,Protein,3234,ChEMBL(conf≥7) + UniProt + GWAS
+Compound → Protein → Gene → Disease,4,3,Gene,3233,ChEMBL(conf≥7) + UniProt + GWAS
+Compound → Protein → Gene → Disease,4,4,Disease,7806,ChEMBL(conf≥7) + UniProt + GWAS
+Disease → Gene → Protein → GO Term,4,1,Disease,11645,GWAS + UniProt + GO
+Disease → Gene → Protein → GO Term,4,2,Gene,14455,GWAS + UniProt + GO
+Disease → Gene → Protein → GO Term,4,3,Protein,14455,GWAS + UniProt + GO
+Disease → Gene → Protein → GO Term,4,4,GO Term,16912,GWAS + UniProt + GO
+Compound → Protein₁ → Pathway → Protein₂,4,1,Compound,907512,ChEMBL(conf≥9) + Reactome
+Compound → Protein₁ → Pathway → Protein₂,4,2,Protein₁,2884,ChEMBL(conf≥9) + Reactome
+Compound → Protein₁ → Pathway → Protein₂,4,3,Pathway,1862,ChEMBL(conf≥9) + Reactome
+Compound → Protein₁ → Pathway → Protein₂,4,4,Protein₂,11824,ChEMBL(conf≥9) + Reactome
+Disease₁ → Gene → Protein → Compound → Disease₂ (药物重定向链),5,1,Disease₁,5498,GWAS + UniProt + ChEMBL + drug_indications
+Disease₁ → Gene → Protein → Compound → Disease₂ (药物重定向链),5,2,Gene,1914,GWAS + UniProt + ChEMBL + drug_indications
+Disease₁ → Gene → Protein → Compound → Disease₂ (药物重定向链),5,3,Protein,1914,GWAS + UniProt + ChEMBL + drug_indications
+Disease₁ → Gene → Protein → Compound → Disease₂ (药物重定向链),5,4,Compound,4361,GWAS + UniProt + ChEMBL + drug_indications
+Disease₁ → Gene → Protein → Compound → Disease₂ (药物重定向链),5,5,Disease₂,2160,GWAS + UniProt + ChEMBL + drug_indications
+Disease → Gene → Protein → Pathway → GO Term (功能注释链),5,1,Disease,10748,GWAS + UniProt + Reactome + GO
+Disease → Gene → Protein → Pathway → GO Term (功能注释链),5,2,Gene,8830,GWAS + UniProt + Reactome + GO
+Disease → Gene → Protein → Pathway → GO Term (功能注释链),5,3,Protein,8830,GWAS + UniProt + Reactome + GO
+Disease → Gene → Protein → Pathway → GO Term (功能注释链),5,4,Pathway,2232,GWAS + UniProt + Reactome + GO
+Disease → Gene → Protein → Pathway → GO Term (功能注释链),5,5,GO Term,15810,GWAS + UniProt + Reactome + GO

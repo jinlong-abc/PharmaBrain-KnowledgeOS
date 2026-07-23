@@ -1,0 +1,21 @@
+subject,relation,object,count
+Compound,binds,Protein,22084073
+Gene,expressed_in,Cell Line,17499682
+Variant,causes,Disease,5722913
+Protein,associated_with,Disease,2273717
+Gene,essential_in,Cell Line,2181796
+Protein,has_structure,Structure,1933954
+Protein,interacts_with,Protein,1858944
+Protein,annotated_with,GO Term,1597004
+Drug,causes_AE,Disease,1177668
+Gene,associated_with,Disease,1064375
+Drug,tested_in,Disease,771116
+Drug,treats,Disease,140056
+Protein,participates_in,Pathway,48999
+Drug,targets,Protein,41956
+Gene,participates_in,Pathway,39327
+PROTAC/TPD,degrades,Protein,27989
+AMP,kills,Pathogen,12077
+Covalent Binder,covalently_binds,Protein,7375
+ADC,treats,Disease,2446
+Antibody,targets,Protein,10

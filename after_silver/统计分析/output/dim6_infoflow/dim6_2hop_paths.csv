@@ -1,0 +1,6 @@
+path_template,hop,bridge_entity,n_bridge_in_src,n_bridge_in_dst,note
+Compound→[binds]→Protein→[participates_in]→Pathway,2,Protein (UniProt),8826,12111,ChEMBL target_uniprot → Reactome protein_pathways
+Compound→[binds]→Protein→[associated_with]→Disease,2,Protein (UniProt/Ensembl),8826,17058,ChEMBL→UniProt / OpenTargets score>=0.2
+Protein→[pathway]→Protein (co-pathway),2,Pathway,12111,12111,Reactome protein_pathways self-join (co-pathway protein pairs)
+Drug→[targets]→Protein→[causes via gene]→Disease,2,Protein/Gene,3192,9663,DrugCentral uniprot → ClinVar gene_symbol (需外部gene-protein映射)
+Compound→[binds]→Protein→[interacts_with]→Protein,2,Protein (interaction),8826,16201,ChEMBL DTI → STRING PPI (score>=700)

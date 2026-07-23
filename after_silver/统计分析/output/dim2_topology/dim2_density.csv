@@ -1,0 +1,16 @@
+subject,relation,object,n_subject,n_object,theoretical_max,observed_pairs,density_pct
+Compound,binds,Protein,2409270,20416,49187656320,14824138,0.0301
+Covalent Binder,covalently_binds,Protein,0,20416,0,3116,0.0
+Drug,causes_AE,Disease,9990,46960,469130400,546229,0.1164
+Drug,targets,Protein,9990,20416,203955840,20968,0.0103
+Drug,treats,Disease,9990,46960,469130400,93315,0.0199
+Gene,essential_in,Cell Line,28340,1959,55518060,2181796,3.9299
+Gene,expressed_in,Cell Line,28340,1959,55518060,17499682,31.5207
+Gene,participates_in,Pathway,28340,2848,80712320,39327,0.0487
+PROTAC/TPD,degrades,Protein,0,20416,0,10204,0.0
+Protein,annotated_with,GO Term,20416,38739,790895424,289043,0.0365
+Protein,associated_with,Disease,20416,46960,958735360,2273717,0.2372
+Protein,has_structure,Structure,20416,250359,5111329344,470430,0.0092
+Protein,interacts_with,Protein,20416,20416,208396320,1858944,0.892
+Protein,participates_in,Pathway,20416,2848,58144768,48999,0.0843
+Variant,causes,Disease,4417666,46960,207453595360,5722912,0.0028

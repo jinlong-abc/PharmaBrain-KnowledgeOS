@@ -1,0 +1,116 @@
+adc_name,antigen_name,antigen_short,uniprot_id,antibody_name,payload_name,linker_name,drug_status,dar,organization
+9MW-2821,Nectin-4 (NECTIN4),NECTIN4,,Bulumtatug,Monomethyl auristatin E,IDM-Val-Cit-PBCA,Phase 1/2,4,"Jiangsu Maiweikang New Drug R & D Co., Ltd.; Mabwell (Shanghai) Bioscience Co., Ltd."
+9MW-2921,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,Undisclosed,DNA topoisomerase-I inhibitor,Undisclosed,Phase 1/2,4,"Mabwell (Shanghai) Bioscience Co., Ltd."
+ABBV-319,B-lymphocyte antigen CD19 (CD19),CD19,,Anti-CD19 ABBV319 IgG1 mAb,Proprietary GRM agonist,Formyl-Ala-Ala,Phase 1,4,"AbbVie, Inc."
+ABBV-787,Myeloid cell surface antigen CD33 (CD33),CD33,,undisclosed,BET degrader,undisclosed,Phase 1 (Terminated),Undisclosed,ABBVIE INC.
+ADCT-502,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,SG3199,Mal-PEG8-Val-Ala-PABC,Phase 1 (Terminated),1.7,ADC Therapeutics SA
+ADCT-602,B-cell receptor CD22 (CD22),CD22,,Epratuzumab,SG3199,Mal-PEG8-Val-Ala-PABC,Phase 1/2,1.7,ADC Therapeutics SA
+ADRX-0706,Nectin-4 (NECTIN4),NECTIN4,,Undisclosed,AP052,,Phase 1,8,"Adcentrx Therapeutics, Inc."
+ARX-788,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Modified pAcPhe trastuzumab,Monomethyl auristatin F,Hydroxylamine-PEG4,Phase 2,1.9,"Ambrx, Inc.; Zhejiang Medicine Co., Ltd.; Novocodex Biopharmaceuticals Co., Ltd."
+AVE-9633,Myeloid cell surface antigen CD33 (CD33),CD33,,Anti-CD33 mAb huMy9-6,Mertansine DM4,N-succinimidyl 4-(2-pyridyldithio) butanoate (SPDB),Phase 1 (Terminated),3.5,"ImmunoGen, Inc.; Sanofi"
+Alpha-CD30-Val-Cit-MMAE,Tumor necrosis factor receptor superfamily member 8 (TNFRSF8),TNFRSF8,,Anti-CD30 alphaCD30-vcMMAE mAb,Monomethyl auristatin E,Mc-Val-Cit-PABC,Terminated,4,Oxford BioTherapeutics Ltd.; Seagen Inc.
+Anti-TROP2 ADC (XDCExplorer),Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,Undisclosed,Undisclosed,Undisclosed,Terminated,,Pharma Mar SA; Seagen Inc.
+Antibody-drug conjugate (Scripps),Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Undisclosed,Undisclosed,Undisclosed,Terminated,,The Scripps Research Institute
+B-003,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,Mertansine DM1,Succinimidyl-4-(N-maleimidomethyl)cyclohexane-1-carboxylate (SMCC),Phase 1,Undisclosed,"Shanghai Jiaolian Drug Development Co. Ltd.; Shanghai Pharmaceuticals Holding Co., Ltd."
+BAT8001,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,BAT0606,Maytansinoid derivative of batansine,6-Maleimidocaproic acid,Phase 3 (Terminated),3.5,"Bio-Thera Solutions, Ltd."
+BAT8003,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,Undisclosed,Maytansinoid derivative of batansine,6-Maleimidocaproic acid,Phase 1 (Terminated),3.5,"Bio-Thera Solutions, Ltd."
+BAT8007,Nectin-4 (NECTIN4),NECTIN4,,Undisclosed,Exatecan,,Phase 1,Undisclosed,"Bio-Thera Solutions, Ltd."
+BAT8008,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,Undisclosed,Exatecan,,Phase 1,6,"Bio-Thera Solutions, Ltd."
+BAT8010,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Undisclosed,Exatecan,,Phase 1,Undisclosed,"Bio-Thera Solutions, Ltd."
+BAY-1862864,B-cell receptor CD22 (CD22),CD22,,Epratuzumab,227Th,Undisclosed,Phase 1 (Terminated),Undisclosed,Bayer AG
+BDC-1001,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,TORL7/8 agonist T785,BG based linker,Phase 2 (Terminated),Undisclosed,"Bolt Biotherapeutics, Inc."
+BI-CON-02,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,Undisclosed,Undisclosed,Phase 1 (Terminated),Undisclosed,BioIntegrator LLC
+BI0106,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,Undisclosed,Undisclosed,Undisclosed,Phase 1,Undisclosed,"Protheragen, Inc."
+BIO-106,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,Undisclosed,TAMTM,Undisclosed,Phase 1/2,Undisclosed,"BiOneCure Therapeutics, Inc."
+BL-M02D1,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,hu4D3,Camptothecin analogue ED04,,Phase 1/2,8,"Sichuan Baili Pharmaceutical Co., Ltd.; Systimmune, Inc.; Chengdu Bailidote Biological Pharmaceutical Co., Ltd."
+BL-M07D1,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,Camptothecin analogue ED04,,Phase 3,8,"Sichuan Baili Pharmaceutical Co., Ltd.; Systimmune, Inc.; Chengdu Bailidote Biological Pharmaceutical Co., Ltd."
+BL-M08D1,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,Undisclosed,Camptothecin analogue ED04,Gly-Mal-Gly-Gly-Phe-Gly,Phase 1,Undisclosed,"Sichuan Baili Pharmaceutical Co., Ltd."
+BL-M11D1,Myeloid cell surface antigen CD33 (CD33),CD33,,Gemtuzumab,Camptothecin analogue ED04,Gly-Mal-Gly-Gly-Phe-Gly,Phase 1,10,"Sichuan Baili Pharmaceutical Co., Ltd.; Chengdu Bailidote Biological Pharmaceutical Co., Ltd.; Sichuan Biokin Pharmaceutical Co., Ltd."
+BL-M17D1,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Undisclosed,Undisclosed,Undisclosed,Phase 1,Undisclosed,"Sichuan Baili Pharmaceutical Co., Ltd."
+Brentuximab vedotin,Tumor necrosis factor receptor superfamily member 8 (TNFRSF8),TNFRSF8,P28908,Brentuximab,Monomethyl auristatin E,Mc-Val-Cit-PABC,"Approved (FDA): Aug, 2011",4,"Seagen Inc.; BSP Pharmaceuticals SpA; Takeda Pharmaceutical Co., Ltd."
+CD30-BTG-ADC,Tumor necrosis factor receptor superfamily member 8 (TNFRSF8),TNFRSF8,,Anti-CD30 mAb cAC10Q,Monomethyl auristatin E,PEG3-benzotriazole-PEG-Val-Cit-PABC,Terminated,4,Innate Pharma SA
+CRB-701,Nectin-4 (NECTIN4),NECTIN4,,Undisclosed,Monomethyl auristatin E,NH2-PEG3-Val-Cit-PABC,Phase 1/2,2,"CSPC Jushi Biomedicine Co., Ltd.; Corbus Pharmaceuticals, Inc."
+Coltuximab ravtansine,B-lymphocyte antigen CD19 (CD19),CD19,,Coltuximab,Mertansine DM4,N-succinimidyl 4-(2-pyridyldithio) butanoate (SPDB),Phase 2 (Terminated),3 to 4,"ImmunoGen, Inc.; Sanofi"
+DAC-1002,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,Undisclosed,CPT113,,Phase 1,Undisclosed,"Hangzhou DAC Biotechnology Co., Ltd."
+DB-1303,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,P1003,Mc-Gly-Gly-Phe-Gly,Phase 3,8,Duality Biologics; BioNTech SE
+DB-1305,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,Undisclosed,P1003,Mc-Gly-Gly-Phe-Gly,Phase 1/2,Undisclosed,Duality Biologics
+DHES-0815A,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,MHES0488A,"Pyrrolo[2,1-c][1,4]benzodiazepine monoamide (PBD-MA)",,Phase 1 (Terminated),2,"Genentech, Inc.; Roche Holding AG"
+DP-303c,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,Monomethyl auristatin E,NH2-PEG3-Val-Cit-PABC,Phase 3,2,"CSPC Zhongqi Pharmaceutical Technology Shijiazhuang Co., Ltd.; CSPC Pharmaceutical Group Ltd."
+DX126-262,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,DX-CHO9,Tubulysin B analog Tub114,Mal-PEG10-Ala-Ala-linker,Phase 2,3.5 to 3.8,"Hangzhou DAC Biotech Co., Ltd."
+DXC-007,Myeloid cell surface antigen CD33 (CD33),CD33,,A recombinant humanized anti-CD33 monoclonal antibody,Tubulysin B analog Tub255,Undisclosed,Phase 1,Undisclosed,"Hangzhou DAC Biotech Co., Ltd."
+Datopotamab deruxtecan,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,P09758,Datopotamab,DX-8951 derivative (DXd),Mc-Gly-Gly-Phe-Gly,"Approved (FDA): Jan, 2025",4,"Daiichi Sankyo Co., Ltd.; AstraZeneca PLC; Baxter Oncology GmbH"
+Disitamab vedotin,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Hertuzumab,Monomethyl auristatin E,Mc-Val-Cit-PABC,"Approved (FDA): Jun, 2021",4,"RemeGen Co., Ltd; RemeGen Co., Ltd; Merck Sharp & Dohme LLC"
+EDO-B278,Tissue factor (F3),F3,,Undisclosed,Undisclosed,Undisclosed,Terminated,,Mundipharma EDO GmbH
+ESG-401,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,A humanized IgG1 monoclonal antibody,Active metabolite of irinotecan SN38,,Phase 3,8,Shanghai Escugen Biotechnology
+Enfortumab vedotin,Nectin-4 (NECTIN4),NECTIN4,Q96NY8,Enfortumab,Monomethyl auristatin E,Mc-Val-Cit-PABC,"Approved (FDA): Dec, 2019",3.8,"Astellas Pharma, Inc.; Seagen Inc.; Baxter Oncology GmbH"
+F0002-ADC,Tumor necrosis factor receptor superfamily member 8 (TNFRSF8),TNFRSF8,,Brentuximab,Mertansine DM1,Succinimidyl-4-(N-maleimidomethyl)cyclohexane-1-carboxylate (SMCC),Phase 1,3.37,"Shanghai Fudan Zhangjiang Bio Pharmaceutical Co., Ltd."
+FDA-018,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,A humanized monoclonal antibody against human Trop-2,Active metabolite of irinotecan SN38,,Phase 3,7.6,"Shanghai Fudan Zhangjiang Bio Pharmaceutical Co., Ltd."
+FDA-022,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,DX-8951 derivative (DXd),Mc-Val-Ala-PABC double self-immolative linker,Phase 1,8,"Shanghai Fudan Zhangjiang Bio Pharmaceutical Co., Ltd."
+FS-1502,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,Monomethyl auristatin F,,Phase 3,2,Iksuda Therapeutics; Shanghai Fosun Pharmaceutical
+FZ-AD004,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,Undisclosed,DX-8951 derivative (DXd),Mc-Val-Ala-PABC double self-immolative linker,Phase 1,Undisclosed,"Shanghai Fudan Zhangjiang Bio Pharmaceutical Co., Ltd."
+GB-251,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Undisclosed,Monomethyl auristatin E,,Phase 1 (Terminated),4,NewBio Therapeutics
+GQ-1001,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,Mertansine DM1,MCC-Gly6-Thr-Glu3-Pro-Leu-Ala3-Leu,Phase 1,2,GeneQuantum Healthcare (Suzhou) Co. Ltd.
+GQ-1005,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Undisclosed,DX-8951 derivative (DXd),,Phase 3,4,GeneQuantum Healthcare (Suzhou) Co. Ltd.
+GQ-1007,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Undisclosed,TLR7/8 agonist,,Phase 1 (Terminated),Undisclosed,"GeneQuantum Healthcare (Suzhou) Co. Ltd.; Borui Biomedical Technology (Suzhou) Co., Ltd."
+GQ-1010,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,Undisclosed,Camptothecin analogue,,Phase 1/2,Undisclosed,GeneQuantum Healthcare (Suzhou) Co. Ltd.
+Gemtuzumab ozogamicin,Myeloid cell surface antigen CD33 (CD33),CD33,P20138,Gemtuzumab,N-acetyl-gamma-calicheamicin,AcButDMH,"Approved (FDA): Mar, 2000",2 to 3,Pfizer Inc.; Wyeth Pharmaceuticals LLC
+HM2- MMAE,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab variant,Monomethyl auristatin E,,Phase 1 (Terminated),2,"Alteogen, Inc.; Shenyang Sunshine Pharmaceutical Co., Ltd."
+IBI-354,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,DX-8951 derivative (DXd),"PODS-CHX-A""-DTPA",Phase 3,Undisclosed,Innovent Biologics (Suzhou) Co. Ltd.
+IKS-03,B-lymphocyte antigen CD19 (CD19),CD19,,Undisclosed,Pyrrolobenzo diazepine prodrug,Tumor-cleavable linker,Phase 1,2,Iksuda Therapeutics Ltd.
+IMGN-779,Myeloid cell surface antigen CD33 (CD33),CD33,,Z4681A,DGN462,Sulfo-SPDB,Phase 1 (Terminated),3,"ImmunoGen, Inc."
+IPH-4502,Nectin-4 (NECTIN4),NECTIN4,,Undisclosed,Exatecan,Cleavable hydrophilic linker,Phase 1,8,Innate Pharma SA
+Iladatuzumab vedotin,B-cell antigen receptor complex-associated protein beta chain (CD79B),CD79B,,Iladatuzumab,Monomethyl auristatin E,Mc-Val-Cit-PABC,Phase 1 (Terminated),2,F. Hoffmann-La Roche Ltd.; Roche Holding AG
+Inotuzumab ozogamicin,B-cell receptor CD22 (CD22),CD22,P20273,Inotuzumab,N-acetyl-gamma-calicheamicin,AcButDMH,"Approved (FDA): Aug, 2017",6,Pfizer Inc.; Wyeth Pharmaceuticals LLC
+JS108,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,Undisclosed,Tubulysin 196,,Phase 1 (Terminated),Undisclosed,"Hangzhou DAC Biotech Co., Ltd.; Shanghai Junshi Biosciences Co., Ltd."
+KH-815,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,hRS7,Exatecan+Triptolide,,Phase 1,7.5 (4+3.5),"Chengdu Kanghong Biotechnologies Co., Ltd"
+LCB-84,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,Hu2G10,Monomethyl auristatin E,b-glucuronidase cleavable linker,Phase 1/2,4,"LegoChem Biosciences, Inc."
+LY-4052031,Nectin-4 (NECTIN4),NECTIN4,,A human IgG1 Fc-silent monoclonal Nectin-4 antibody,LSN3889710,,Phase 1,8,Eli Lilly & Co.
+LY-4101174,Nectin-4 (NECTIN4),NECTIN4,,Undisclosed,Monomethyl auristatin E,,Phase 1,8,Eli Lilly & Co.
+Lintuzumab Ac-225,Myeloid cell surface antigen CD33 (CD33),CD33,,Lintuzumab,AC225,DOTA-P-toluene isothiocyanate,Phase 1 (Terminated),Undisclosed,"PDL BioPharma, Inc.; Actinium Pharmaceuticals, Inc."
+Loncastuximab tesirine,B-lymphocyte antigen CD19 (CD19),CD19,,Loncastuximab,SG3199,Mal-PEG8-Val-Ala-PABC,"Approved (FDA):Apr, 2021",2.3,"ADC Therapeutics SA; BSP Pharmaceuticals SpA; Overland Pharmaceutical (Shanghai) Co., Ltd"
+MHB-036C,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,Undisclosed,MH30010008,,Phase 1/2,Undisclosed,"Minghui Pharmaceutical (Hangzhou) Co., Ltd."
+MRG-002,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,MAB802,Monomethyl auristatin E,Mc-Val-Cit-PABC,Phase 2,3.8,"Shanghai Miracogen Inc.; Lepu Biopharma Co., Ltd."
+MRG-004A,Tissue factor (F3),F3,,Undisclosed,Monomethyl auristatin E,,Phase 1/2,3.8,"Shanghai Miracogen Inc.; Lepu Biopharma Co., Ltd."
+MT-5111,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Undisclosed,Shiga toxin B subunit (StxB),Undisclosed,Phase 1 (Terminated),Undisclosed,"Molecular Templates, Inc."
+Monoclonal antibody B43-genistein-conjugate,B-lymphocyte antigen CD19 (CD19),CD19,,Undisclosed,Genistein,Undisclosed,Phase 1 (Terminated),Undisclosed,University of Minnesota; Bristol Myers Squibb Co.
+Moxetumomab pasudotox,B-cell receptor CD22 (CD22),CD22,,Moxetumomab,Pseudomonas exotoxin PE38,Mc-Val-Cit-PABC,"Approved (FDA): Sep, 2018",Undisclosed,AstraZeneca PLC
+NBT508,B-cell antigen receptor complex-associated protein beta chain (CD79B),CD79B,,Undisclosed,Monomethyl auristatin E,,Phase 1,2,"NewBio Therapeutics; TOT BIOPHARM International Co. Ltd.; Xingang Biomedical Technology (Shanghai) Co., Ltd."
+NJH-395,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Anti-HER2 NJH395 mAb,Tolllike receptor 7 agonist,Noncleavable linker,Phase 1 (Terminated),Undisclosed,Novartis Pharma AG
+OBI-992,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,R4702,Exatecan,Mal-PEG24-Val-Ala-PABC,Phase 1/2,4,"Biosion, Inc."
+ORM-5029,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Pertuzumab,SMol006,Mc-Val-Cit-PABC,Phase 1 (Terminated),4,"Orum Therapeutics, Inc."
+ORM-6151,Myeloid cell surface antigen CD33 (CD33),CD33,,OR000283,SMol006,,Phase 3,4,"Orum Therapeutics, Inc."
+PF-06664178,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,PF-06478924,Auristatin 0101,AcLys-Val-Cit-PABC,Phase 1 (Terminated),2,Pfizer Inc.
+PF-06804103,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,T-(kK183C+K290C),Auristatin 0101,Mc-Val-Cit-PABC,Phase 1 (Terminated),4,Pfizer Inc.
+Pertuzumab zuvotolimod,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Pertuzumab,Analogue of motolimod,Mc-Val-Cit-PABC,Phase 1 (Terminated),Undisclosed,"Silverback Therapeutics, Inc.; ARS Pharmaceuticals, Inc."
+Pinatuzumab vedotin,B-cell receptor CD22 (CD22),CD22,,Pinatuzumab,Monomethyl auristatin E,Mc-Val-Cit-PABC,Phase 1 (Terminated),3 to 4,"Genentech, Inc."
+Polatuzumab vedotin,B-cell antigen receptor complex-associated protein beta chain (CD79B),CD79B,,Polatuzumab,Monomethyl auristatin E,Mc-Val-Cit-PABC,"Approved (FDA): Jun, 2019",3.5,"Genentech, Inc.; Chugai Pharmaceutical Co., Ltd.; F. Hoffmann-La Roche Ltd.; Roche Holding AG"
+RFB4-SMPT-dgA,B-cell receptor CD22 (CD22),CD22,,RFB4,Deglycosylated ricin A-chain (dgA),Succynimidyloxycarbonyl-alpha-methyl-alpha-(2-pyridyl-dithio) toluene (SMPT),Phase 1 (Terminated),Undisclosed,National Cancer Institute; The University of Texas Southwestern Medical Center
+Recombinant anti-HER2 humanized mAb-DM1,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Undisclosed,Mertansine DM1,Undisclosed,Phase 1,,"Qilu Pharmaceutical Co., Ltd."
+SBT-6290,Nectin-4 (NECTIN4),NECTIN4,,Undisclosed,TLR8 agonist,Undisclosed,Phase 1/2 (Terminated),Undisclosed,"Silverback Therapeutics, Inc.; ARS Pharmaceuticals, Inc."
+SGN-35T,Tumor necrosis factor receptor superfamily member 8 (TNFRSF8),TNFRSF8,,Brentuximab,Monomethyl auristatin E,,Phase 1,Undisclosed,Pfizer Inc.
+SGN-CD19A,B-lymphocyte antigen CD19 (CD19),CD19,,Denintuzumab,Monomethyl auristatin F,Maleimido-caproyl,Phase 1 (Terminated),4,Seagen Inc.
+SGN-CD19B,B-lymphocyte antigen CD19 (CD19),CD19,,Anti-CD19 mAb hBU12ec,SGD-1882,Mc-Val-Ala,Phase 1 (Terminated),2,Seagen Inc.
+SHR-4602,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Pertuzumab,Eribulin derivatives ER300,,Phase 2,Undisclosed,"Jiangsu Hengrui Pharmaceuticals Co., Ltd."
+SHR-A1201,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,Mertansine DM1,Succinimidyl-4-(N-maleimidomethyl)cyclohexane-1-carboxylate (SMCC),Phase 1 (Terminated),3.5,"Jiangsu Hengrui Pharmaceuticals Co., Ltd.; Shanghai Hengrui Pharmaceutical Co., Ltd."
+SHR-A1912,B-cell antigen receptor complex-associated protein beta chain (CD79B),CD79B,,SHR-1920,SHR9265,Mc-Gly-Gly-Phe-Gly,Phase 1,4,"Jiangsu Hengrui Pharmaceuticals Co., Ltd.; Shanghai Hengrui Pharmaceutical Co., Ltd."
+SHR-A1921,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,Tizetatug,SHR9265,Mc-Gly-Gly-Phe-Gly,Phase 2,4,"Suzhou Suncadia Biopharmaceuticals Co., Ltd.; Shanghai Hengrui Pharmaceutical Co., Ltd."
+SHR-A2102,Nectin-4 (NECTIN4),NECTIN4,,Undisclosed,9106-IM-2,Mc-Gly-Gly-Phe-Gly,Phase 3,Undisclosed,"Shanghai Hengrui Pharmaceutical Co., Ltd."
+SKB-410,Nectin-4 (NECTIN4),NECTIN4,,Undisclosed,Undisclosed,Undisclosed,Phase 1/2,Undisclosed,"Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd."
+SMP-656,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Undisclosed,Eribulin,,Phase 1,4,"Xiling Lab Pharmaceutical Co., Ltd"
+Sacituzumab govitecan,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,P09758,Sacituzumab,Active metabolite of irinotecan SN38,CL2A,"Approved (FDA): Apr, 2020",7.6,"Immunomedics, Inc.; Gilead Sciences, Inc.;BSP Pharmaceuticals SpA;Everest Medicines (Singapore) Pte. Ltd"
+Sacituzumab tirumotecan,Tumor-associated calcium signal transducer 2 (TROP2),TROP2,,Sacituzumab,KL610023,Pyrimidine-CL2A-carbonate,"Approved (FDA): Nov, 2024",7 to 8,"Sichuan Kelun Pharmaceutical Co., Ltd.; KLUS Pharma, Inc.; Merck & Co., Inc."
+TAA-013,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,Mertansine DM1,Succinimidyl-4-(N-maleimidomethyl)cyclohexane-1-carboxylate (SMCC),Phase 3 (Terminated),3.5,Tot Biopharm Co. Ltd.
+TAC-001,B-cell receptor CD22 (CD22),CD22,,Mozistobart,Differentiated TLR-9 agonist (T-CpG),Undisclosed,Phase 1/2,Undisclosed,"Tallac Therapeutics, Inc."
+TRPH-222,B-cell receptor CD22 (CD22),CD22,,Undisclosed,Maytansinoid derivative of TRPH-222,HIPS-4AP,Phase 1 (Terminated),2,"Catalent, Inc.; Triphase Accelerator Corp.; Triphase Research and Development III Corp."
+Tisotumab vedotin,Tissue factor (F3),F3,,Tisotumab,Monomethyl auristatin E,Mc-Val-Cit-PABC,"Approved (FDA): Sep 22, 2021",4,"Seagen Inc.; Genmab A/S; Zai Lab Ltd; Rps Medical Technology (Beijing) Co., Ltd."
+Trastuzumab botidotin,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,Duostatin 5,K-lock-Val-Cit-PABC,"Approved (FDA): Oct, 2025",2,"Sichuan Kelun Pharmaceutical Co., Ltd.; Fudan University; KLUS Pharma, Inc.; Levena Biopharma US, Inc."
+Trastuzumab deruxtecan,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,DX-8951 derivative (DXd),Mc-Gly-Gly-Phe-Gly,"Approved (FDA): Dec 05, 2019",8,Daiichi Sankyo Inc.; AstraZeneca PLC; Baxter Oncology GmbH
+Trastuzumab duocarmazine,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,seco-DUBA,Mal-PEG2-Val-Cit-PABA-Cyclization Spacer,Phase 3,2.8,Synthon BV; Byondis BV
+Trastuzumab emtansine,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,P04626,Trastuzumab,Mertansine DM1,Succinimidyl-4-(N-maleimidomethyl)cyclohexane-1-carboxylate (SMCC),"Approved (FDA): Feb 22, 2013",3.5,"Genentech, Inc.; Roche Holding AG; Chugai Pharmaceutical Co., Ltd.; F. Hoffmann-La Roche Ltd."
+Trastuzumab rezetecan,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,SHR9265,Mc-Gly-Gly-Phe-Gly,"Approved (FDA): May, 2025",5.3 to 6.4,"Jiangsu Hengrui Pharmaceuticals Co., Ltd.; Suzhou Suncadia Biopharmaceuticals Co., Ltd."
+Trastuzumab-dTSPEG-MMAF,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Trastuzumab,Monomethyl auristatin F,dTSPEG,Terminated,4,"Igenica Biotherapeutics, Inc."
+Vadastuximab talirine,Myeloid cell surface antigen CD33 (CD33),CD33,,Vadastuximab,SGD-1882,Mc-Val-Ala,Phase 3 (Terminated),2,Seagen Inc.
+XB-002,Tissue factor (F3),F3,,Samatatug,ZD02044,Mc-PEG3-Val-Cit,Phase 1 (Terminated),3.3,"Iconic Therapeutics, Inc.; Exelixis, Inc.; Exelis, Inc."
+XMT-1522,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,XMT-1519,Auristatin F hydroxypropylamide (AF-HPA),Fleximer polymer,Phase 1 (Terminated),12,"Mersana Therapeutics, Inc.; Adimab LLC; Takeda Pharmaceutical Co., Ltd."
+XMT-2056,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,HT-19,STING agonist of XMT-2056,Hydrophilic linker of XMT-2056,Phase 1,8,"Mersana Therapeutics, Inc."
+ZV0203,Receptor tyrosine-protein kinase erbB-2 (HER2),HER2,,Pertuzumab,Duostatin 5,Pip-Val-Cit,Phase 1,2,"Zhejiang Hisun Pharmaceutical Co., Ltd.; Zhejiang Zova Biotherapeutics Inc"

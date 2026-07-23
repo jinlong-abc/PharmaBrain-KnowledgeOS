@@ -1,0 +1,11 @@
+confidence_score,n,label
+0,2321693,0: No confidence
+1,9066444,1: Homologous compound
+2,23520,2
+3,115140,3: Approximate target
+4,99469,4
+5,157142,5: Target/pathway mapped
+6,133933,6
+7,86747,7: Correct target
+8,2988904,8
+9,4226351,9: Direct single protein

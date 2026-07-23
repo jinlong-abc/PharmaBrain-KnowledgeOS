@@ -1,0 +1,25 @@
+relation,subject,object,source,count,db,label
+binds,Compound,Protein,ChEMBL,19219343,chembl.db,Compound →[binds]→ Protein
+binds,Compound,Protein,BindingDB,2864730,bindingdb.db,Compound →[binds]→ Protein
+targets,Drug,Protein,DrugCentral,41956,drugcentral.db,Drug →[targets]→ Protein
+treats,Drug,Disease,ChEMBL,55442,chembl.db,Drug →[treats]→ Disease
+treats,Drug,Disease,DrugCentral,84614,drugcentral.db,Drug →[treats]→ Disease
+treats,ADC,Disease,ADCdb,2446,adcdb.db,ADC →[treats]→ Disease
+causes_AE,Drug,Disease,SIDER,163206,sider.db,Drug →[causes_AE]→ Disease
+causes_AE,Drug,Disease,DrugCentral,1014462,drugcentral.db,Drug →[causes_AE]→ Disease
+participates_in,Protein,Pathway,Reactome,48999,reactome.db,Protein →[participates_in]→ Pathway
+participates_in,Gene,Pathway,KEGG,39327,kegg.db,Gene →[participates_in]→ Pathway
+associated_with,Protein,Disease,OpenTargets,2273717,opentargets.db,Protein →[associated_with]→ Disease
+associated_with,Gene,Disease,GWAS,1064375,gwas.db,Gene →[associated_with]→ Disease
+causes,Variant,Disease,ClinVar,5722913,clinvar.db,Variant →[causes]→ Disease
+annotated_with,Protein,GO Term,GO,1597004,go.db,Protein →[annotated_with]→ GO Term
+interacts_with,Protein,Protein,STRING(≥400),1858944,string.db,Protein →[interacts_with]→ Protein
+has_structure,Protein,Structure,PDB SIFTS,1933954,pdb.db,Protein →[has_structure]→ Structure
+degrades,PROTAC/TPD,Protein,PROTACdb,1353,protacdb.db,PROTAC/TPD →[degrades]→ Protein
+degrades,PROTAC/TPD,Protein,TPDdb,26636,tpddb.db,PROTAC/TPD →[degrades]→ Protein
+targets,Antibody,Protein,ADCdb,10,adcdb.db,Antibody →[targets]→ Protein
+kills,AMP,Pathogen,CAMP,12077,camp.db,AMP →[kills]→ Pathogen
+tested_in,Drug,Disease,ClinicalTrials,771116,clinicaltrials.db,Drug →[tested_in]→ Disease
+expressed_in,Gene,Cell Line,DepMap,17499682,depmap.db,Gene →[expressed_in]→ Cell Line
+essential_in,Gene,Cell Line,DepMap,2181796,depmap.db,Gene →[essential_in]→ Cell Line
+covalently_binds,Covalent Binder,Protein,CovBinderInPDB,7375,covbinderinpdb.db,Covalent Binder →[covalently_binds]→ Protein

@@ -1,0 +1,16 @@
+label,entity_type,dedup_count
+"Protein
+(UniProt acc)",Protein,96098
+"Gene
+(symbol, human)",Gene,107186
+"Disease
+(EFO ID)",Disease,67007
+"Compound
+(InChIKey)",Compound,3116890
+"Pathway
+(Reactome)",Pathway,2848
+"Pathway
+(KEGG)",Pathway,370
+GO Term,GO Term,38739
+"Variant
+(ClinVar)",Variant,4417666
